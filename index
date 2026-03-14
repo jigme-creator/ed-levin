@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ed Levin Weather Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Ed Levin Weather Dashboard</h1>
+    <p class="tagline">Quick‑look flying forecast for Ed R. Levin Park</p>
+  </header>
+
+  <main class="container">
+    <section class="cards">
+      <article class="card" id="today-card">
+        <h2>Today</h2>
+        <div class="card-main">
+          <div class="temp-block">
+            <div class="temp-range">
+              <span id="today-max-temp">--</span> /
+              <span id="today-min-temp">--</span> °C
+            </div>
+            <div class="summary" id="today-summary">Loading...</div>
+          </div>
+          <div class="wind-block">
+            <div>Wind: <span id="today-wind">--</span> kt</div>
+            <div>Gust: <span id="today-gust">--</span> kt</div>
+            <div>Dir: <span id="today-dir">--</span>°</div>
+            <div class="flyable-badge" id="today-flyable">--</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" id="hourly-card">
+        <h2>Next Hours</h2>
+        <div id="hourly-list" class="hourly-list">
+          <!-- Filled by JS -->
+        </div>
+      </article>
+
+      <article class="card" id="next-days-card">
+        <h2>Next 3 Days</h2>
+        <div id="next-days" class="days-list">
+          <!-- Filled by JS -->
+        </div>
+      </article>
+    </section>
+
+    <section class="notes">
+      <h2>Site notes (Ed Levin)</h2>
+      <ul>
+        <li>Morning site; watch for increasing wind later in the day.[web:6][web:9]</li>
+        <li>Forecast here is a model; check real‑time sensors and WOR guidance.[web:6][web:9][web:13][web:15]</li>
+        <li>Always use your judgment; this is just a convenience tool.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Built for Ed R. Levin Park, CA</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
